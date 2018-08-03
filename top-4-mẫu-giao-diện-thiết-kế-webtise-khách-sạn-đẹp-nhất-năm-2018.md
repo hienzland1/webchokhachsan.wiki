@@ -1,9 +1,10 @@
 Hiện nay, các doanh nghiệp khách sạn đã đầu tư thiết kế website khách sạn nhằm quảng bá thương hiệu và thu hút khách hàng ngày càng rầm rộ. Cùng với đó, đòi hỏi web phải có giao diện đẹp, thu hút mang lại hiệu quả cao. Bài viết dưới đây sẽ chia sẻ với bạn top 4 mẫu giao diện thiết kế website khách sạn đẹp nhất năm 2018.
-Trên thế giới, ngành dịch vụ khách sạn rất phát triển, họ tập trung xây dựng hình ảnh và quảng bá thương hiệu qua truyền thông, quảng cáo và website,...Đặc biệt website là một công cụ giúp họ đạt được hiệu quả tốt nhất. Khi khách hàng truy cập vào môt trang web khách sạn: Hình ảnh, nội dung và bố cục là những điều đầu tiên mà họ nhìn thấy và dựa vào đó có thể đáng giá sự chuyên nghiệp của website của bạn. Vậy bạn cần chăm chút thiết kế web thật hấp dẫn và bắt mắt.
-## Sau đây là 4 mẫu thiết kế website khách sạn đẹp nhất năm 2018
+Trên thế giới, ngành dịch vụ khách sạn rất phát triển, họ tập trung xây dựng hình ảnh và quảng bá thương hiệu qua truyền thông, quảng cáo và website,...Đặc biệt website là một công cụ giúp họ đạt được hiệu quả tốt nhất. Khi khách hàng truy cập vào môt trang web khách sạn: Hình ảnh, nội dung và bố cục là những điều đầu tiên mà họ nhìn thấy và dựa vào đó có thể đáng giá sự chuyên nghiệp của website của bạn. Vậy bạn cần chăm chút thiết kế web thật hấp dẫn và bắt mắt.<br/>
+Sau đây là 4 mẫu [thiết kế website khách sạn đẹp](https://zland.vn/thiet-ke-website-khach-san/) năm 2018
 
 ### 1. Website khách sạn EPIC HOTEL
-Là một trong những web có mẫu thiết kế giao diện đẹp nhất. Với thiết kế phẳng thể hiện sự trang nhã, hiện đại. Web Epic Hotel chọn những hình ảnh nổi bật chân thực về trải nghiệm các dịch vụ tại khách sạn. Thêm vào đó nút đặt phòng trực tuyến hiển thị nổi bật giúp khách hàng dễ dàng đặt phòng. Cùng với đó, là tích hợp video cho người dùng cảm thấy sinh động và chân thực.
+Là một trong những web có mẫu thiết kế giao diện đẹp nhất. Với thiết kế phẳng thể hiện sự trang nhã, hiện đại. Web Epic Hotel chọn những hình ảnh nổi bật chân thực về trải nghiệm các dịch vụ tại khách sạn. Thêm vào đó nút đặt phòng trực tuyến hiển thị nổi bật giúp khách hàng dễ dàng đặt phòng. Cùng với đó, là tích hợp video cho người dùng cảm thấy sinh động và chân thực.<br/>
+![mẫu website đẹp](https://zland.vn/uploads/khach-san.jpg)
 ### 2.  Website khách sạn Corsiva
 Đầy đủ các tính năng cần thiết của một web khách sạn chuyên nghiệp. Giao diện bắt mắt, hình ảnh sống động, Corsiva cho khách hàng ấn tượng ngay khi truy cập trang web của họ. Với thiết kế tinh tế, trang nhã mẫu website khách sạn Corsiva là sự tham khảo không thể bỏ qua dành cho bạn.
 ### 3. Website khách sạn The Hoxton
